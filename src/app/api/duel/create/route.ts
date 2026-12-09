@@ -78,7 +78,7 @@ export async function POST(req: NextRequest) {
       ];
     } else {
       // ─── STANDARD MATCHMAKING DUEL ─────────────────────────────────
-      const validDifficulties = ["Very Easy", "Easy", "Medium", "Hard"] as const;
+      const validDifficulties = ["Easy", "Medium", "Hard"] as const;
       difficulty = validDifficulties.includes(rawDifficulty) ? rawDifficulty : "Medium";
 
       // Select 3 problems matching the requested difficulty
