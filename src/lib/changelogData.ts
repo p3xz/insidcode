@@ -14,12 +14,34 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: ChangelogRelease[] = [
   {
+    version: "v1.4.4",
+    releaseDate: "December 9, 2026",
+    title: "Guest Welcome Experience, Admin Duel Spectating & Auth/Access Hardening",
+    summary:
+      "Introduced a dedicated logged-out Welcome experience with Plus Jakarta Sans display typography, strict member-route login gates, Admin Live Duel Spectating with real-time anti-cheat warnings, multi-layer Edge and Server Component admin hardening, and Google-focused sign-in.",
+    tag: "Latest",
+    added: [
+      "Dedicated Guest Welcome Experience: Logged-out visitors on / now see a focused landing page with Plus Jakarta Sans display typography, core platform pillars, a read-only curriculum preview, and direct sign-in — completely separate from the logged-in workspace.",
+      "Member-Only Home Workspace: Signed-in users visiting / receive a personalized Member Workspace view with live XP, streak metrics, and direct 6-phase jump cards.",
+      "Admin Live Duel Spectating (/admin/duels): Added a Live Duels & Integrity Monitor in the Admin Console with room filters (Live, Flagged, Finished, All), search, and dedicated /admin/duels/[roomCode] spectate views showing real-time player warnings, dismissal state, blocked pastes, tab-away durations, and voided-Elo status.",
+    ],
+    changed: [
+      "Google-Focused Sign-In UI: Temporarily hid the Continue with GitHub login button across /login and the Guest Welcome page while keeping Google OAuth sign-in active.",
+      "Guest Navigation Chrome: Hid member navigation tabs, search modal triggers, and mobile bottom navigation for unauthenticated visitors.",
+    ],
+    security: [
+      "Edge Middleware Login Gate: Protected /problems, /duel, /leaderboard, /stats, /profile, /settings, /onboarding, and /notifications at the edge so unauthenticated users are redirected to /login.",
+      "Multi-Layer Admin Panel Lockdown: Enforced Edge JWT checks, force-dynamic per-page Server Component guards across all /admin pages, JWT revocation for deleted accounts, and strict Cache-Control: no-store, X-Robots-Tag: noindex, and X-Frame-Options: DENY headers.",
+      "Isolated Admin Spectating: Separated admin integrity telemetry strictly into /admin/duels/[roomCode] and /api/admin/duels/[roomCode], keeping public /duel/[roomCode]/spectate free of all admin UI or warning data.",
+    ],
+  },
+  {
     version: "v1.4.3",
     releaseDate: "November 17, 2026",
     title: "Duel Fair-Play Anti-Cheat Suite & Desktop/Mobile Protections",
     summary:
       "Hardened 1v1 Code Duels across desktop and mobile browsers with question copy locks, external paste & clipboard-chip prevention, typing cadence telemetry, tab-focus monitoring, difficulty-scaled solve floors, and automated Elo voiding while keeping Solo Practice 100% unrestricted.",
-    tag: "Latest",
+    tag: "Feature",
     added: [
       "Duel Arena Copy & Paste Locks (Desktop & Mobile): Disabled question text selection and long-press copy across Duel Arena and Spectator views, and blocked external paste, drop, context-menu paste, and mobile virtual keyboard clipboard inserts inside the Duel editor.",
       "Editor Interaction Verification & Minimum Solve Timers: Added per-round HMAC-SHA256 challenges, SHA-256 interaction digests, and difficulty-scaled solve time floors (Very Easy 8s, Easy 15s, Medium 25s, Hard 40s).",
