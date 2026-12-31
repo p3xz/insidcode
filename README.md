@@ -6,6 +6,8 @@
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**Live site:** [insidcode.vercel.app](https://insidcode.vercel.app) · **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) · **Good first issues:** [open issues labelled good first issue](https://github.com/p3xz/insidcode/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
 Built as a personal project to have a focused space for practicing programming fundamentals, with a curriculum aimed at mastering logical thinking, recursion, arrays, and strings before moving on to data structures and algorithms. Built in September 2026.
 
 ## Features
@@ -14,7 +16,8 @@ Built as a personal project to have a focused space for practicing programming f
 - **Six-phase curriculum directory**: searchable, filterable problems across Conditional Thinking, Looping and Patterns, Recursion, Basic Arrays, Strings, and Mixed Logical Challenges, with difficulty labels and phase progress tracking.
 - **Monaco editor with sandboxed execution**: dark developer theme with Python 3, JavaScript (Node.js), C, C++, and Java, run through the OnlineCompiler API with a strict 10s timeout, 100 KB code limit, and 32 KB stdin limit.
 - **Server-evaluated hidden tests and XP**: submissions run on the server against hidden test cases that never reach the browser; first solves earn 10 XP for Easy, 20 XP for Medium, and 30 XP for Hard, while repeat solves earn nothing.
-- **Gamification and social**: timezone-safe practice streaks, 12-month GitHub-style activity heatmaps, global and friends leaderboards, and in-app notifications for achievements and admin announcements.
+- **1v1 coding duels**: create a duel room, share the room code, and race another user on the same problem with server-side evaluation and anti-cheat checks.
+- **Gamification and social**: XP and achievements, timezone-safe practice streaks, 12-month GitHub-style activity heatmaps, global and friends leaderboards, friends, and in-app notifications for achievements and admin announcements.
 - **Admin control center**: server-validated role guards, problem and hidden test case management, user moderation with suspensions, role updates, and manual XP adjustments, leaderboard freeze toggles, and immutable audit logs.
 
 ## Tech Stack
@@ -142,7 +145,7 @@ Never commit real values for these variables; keep them in `.env.local`, which i
 
 ## Contributing
 
-Contributions are welcome. Open an issue first to discuss the change, then submit a pull request with a clear description of what changed and why.
+Contributions are welcome, especially from students making their first pull request. Start with the [contributing guide](CONTRIBUTING.md), pick an issue labelled [good first issue](https://github.com/p3xz/insidcode/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), comment on it before you start, and keep it to one issue per pull request. Run `npm run lint` and `npm run build` before opening the PR.
 
 ## Credits
 
