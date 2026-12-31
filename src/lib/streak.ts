@@ -28,7 +28,17 @@ export function calculateStreak(
 
   const lastDate = new Date(lastActiveDate);
   const currentDate = new Date(today);
-  const diffTime = Math.abs(currentDate.getTime() - lastDate.getTime());
+  const diffTime = currentDate.getTime() - lastDate.getTime();
+
+  // Do not increment or reset streak if stored date is in the future
+  if (diffTime < 0) {
+    return {
+      currentStreak,
+      longestStreak,
+      lastActiveDate,
+    };
+  }
+
   const diffDays = Math.round(diffTime / (1000 * 60 * 60 * 24));
 
   if (diffDays === 1) {
