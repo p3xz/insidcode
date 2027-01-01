@@ -126,7 +126,7 @@ export function Footer() {
           className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 py-5 text-[11px]"
           style={{ borderTop: "1px solid var(--border)", color: "var(--fg-dimmed)" }}
         >
-          <span>© 2026 insidcode. Developed by Namish Yadav (@p3xz).</span>
+          <span>© {new Date().getFullYear()} insidcode. Developed by Namish Yadav (@p3xz).</span>
           <div className="flex items-center gap-4">
             <button
               onClick={openPrivacyChoices}
